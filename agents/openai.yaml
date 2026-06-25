@@ -1,0 +1,4 @@
+interface:
+  display_name: "竞品商品页面变化提醒"
+  short_description: "持续监控竞品商品页的卖点、规格、促销与履约文案变化"
+  default_prompt: "Use $competitor-product-page-change-alerts to define and review a competitor product-page monitoring plan."
